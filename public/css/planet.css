@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+body {
+    background: #070724;
+    background-image: url("/views/assets/background-stars.svg");
+    height: 100%;
+    color: #fff;
+}
+
+.container {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding-bottom: 50px;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head {
+    justify-content: space-between;
+    padding: 20px 35px;
+}
+
+header {
+    font-family: Antonio;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.head p {
+    font-size: 2rem;
+}
+
+.head ul {
+    font-family: League Spartan;
+    width: 35%;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    justify-content: space-between;
+}
+
+.head ul li {
+    color: rgb(255 255 255 / 50%);
+    cursor: pointer;
+    padding: 5px;
+    transition: .75s linear;
+    border-bottom: 1px solid transparent;
+}
+
+.head ul li:hover {
+    border-bottom: 1px solid white;
+    color: white;
+}
+
+main {
+    width: 100%;
+    margin-top: 3.5%;
+}
+
+main .flex {
+    width: 60%;
+}
+
+.planetImage {
+    width: 72%;
+}
+
+.planetContent {
+    width: 28%;
+}
+
+.planetContent h1 {
+    font-family: Antonio;
+    font-size: 4.5rem;
+    margin-bottom: 30px;
+}
+
+.planetContent p {
+    font-family: League Spartan;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.planetContent p:last-of-type {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    font-family: League Spartan;
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.16rem;
+    line-height: 1.5rem;
+    padding: .75rem 0 0.688rem 2rem;
+    cursor: pointer;
+    margin: 15px 0px;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: rgba(216, 216, 216, 0.2);
+    border-color: rgba(216, 216, 216, 0.2);
+    transition: ease-in 0.15s;
+}
+
+.details {
+    margin-top: 3%;
+    width: 100%;
+    gap: 70px;
+}
+
+.details .detailBtn {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 20px 0px 27px 25px;
+    width: fit-content;
+    padding: 20px 0px 20px 30px;
+    width: 14%;
+    height: fit-content;
+}
+
+.details .detailBtn p {
+    font-family: League Spartan;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: rgb(255 255 255 / 50%);
+    margin-bottom: 10px;
+}
+
+.details .detailBtn span {
+    font-family: Antonio;
+    padding-top: 10px;
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+footer {
+    font-family: League Spartan;
+    font-size: 1rem;
+    color: #fff;
+    line-height: 1.5rem;
+    text-align: center;
+}
+
+footer p {
+    margin-top: 30px;
+}
+
+.head ul a.active li {
+    transition-duration: 0s;
+    color: white;
+}
+
+.color {
+    background-color: var(--btn-bg);
+    border-color: var(--btn-border);
+}
+
+.color:hover {
+    background-color: var(--btn-bg);
+    border-color: var(--btn-border);
+}

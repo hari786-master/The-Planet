@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/planet.css">
+</head>
+
+<body>
+    <header>
+        <div class="head flex">
+            <p>THE PLANETS</p>
+            <ul class="flex">
+
+                <a href="/">
+                    <li>Mercury </li>
+                </a>
+                <a href="/venus">
+                    <li>Venus </li>
+                </a>
+                <a href="/earth">
+                    <li>Earth </li>
+                </a>
+                <a href="/mars">
+                    <li>Mars </li>
+                </a>
+                <a href="/jupiter">
+                    <li>Jupiter </li>
+                </a>
+                <a href="/saturn">
+                    <li>Saturn </li>
+                </a>
+                <a href="/uranus">
+                    <li>Uranus </li>
+                </a>
+                <a href="/neptune">
+                    <li>Neptune </li>
+                </a>
+            </ul>
+        </div>
+    </header>
+    <div class="container">
+        <main class="flex">
+            <div class="flex">
+                <div class="planetImage">
+                    <img id="planetImg" src="/views<%= data.images.planet%>" alt="" height="500px">
+                </div>
+                <div class="planetContent">
+                    <h1>
+                        <%= data.name %>
+                    </h1>
+                    <p id="textContent">
+                        <%= data.overview.content %>
+                    </p>
+                    <p>Source :
+                        <a href="<%= data.overview.source %>" target="_blank"> Wikipedia<a>
+                    </p>
+                    <button class="btn color" id="overview">01 OVERVIEW</button>
+                    <button class="btn" id="structure">02 INTERNAL STRUCTURE</button>
+                    <button class="btn" id="geology">03 SURFACE GEOLOGY</button>
+                </div>
+            </div>
+        </main>
+        <div class="details flex">
+            <div class="detailBtn">
+                <p>ROTATION TIME</p>
+                <span>
+                    <%= data.rotation %>
+                </span>
+            </div>
+
+            <div class="detailBtn">
+                <p>REVOLUTION TIME</p>
+                <span>
+                    <%= data.revolution %>
+                </span>
+            </div>
+
+            <div class="detailBtn">
+                <p>RADIUS </p>
+                <span>
+                    <%= data.radius %>
+                </span>
+            </div>
+
+            <div class="detailBtn">
+                <p>AVERAGE TEMP</p>
+                <span>
+                    <%= data.temperature%>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Developed by Harihara Suthan with HTML/CSS/EJS & The Planets API.</p>
+    </footer>
+    <script>
+        let planetData = <%- JSON.stringify(data) %>
+    </script>
+    <script src="/javaScript/script.js"></script>
+</body>
+
+</html>
