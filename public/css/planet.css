@@ -55,12 +55,11 @@ header {
 
 .head ul {
     font-family: League Spartan;
+    width: 35%;
     font-size: 12px;
     letter-spacing: 1.5px;
     font-weight: 700;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
 }
 
 .head ul li {
@@ -77,34 +76,27 @@ header {
 }
 
 main {
-    padding: 0 20px;
+    width: 100%;
+    margin-top: 3.5%;
 }
 
 main .flex {
-    width: 100%;
-    max-width: 1200px;
+    width: 60%;
     flex-direction: row;
-    gap: 40px;
-}
-
-.planetImage {
-    width: 50%;
-    display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.planetImage img {
-    width: 100%clamp(2.5rem, 8vw, 4.5rem);
-    height: auto;
-    max-width: 500px;
+.planetImage {
+    width: 72%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
 }
 
-.planetContent {
-    width: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center
+.planetImage img {
+    height: 500px;
+    width: auto;
 }
 
 .planetContent {
@@ -157,20 +149,14 @@ main .flex {
 .details {
     margin-top: 3%;
     width: 100%;
-    gap: 20px;
-    padding: 0 20px;
-    flex-wrap: wrap;
-    justify-content: center;
+    gap: 70px;
 }
 
 .details .detailBtn {
     border: 1px solid rgba(255, 255, 255, 0.25);
     padding: 20px 0px 20px 30px;
-    width: 100%;
-    max-width: 250px;
+    width: 14%;
     height: fit-content;
-    flex: 1 1 calc(25% - 20px);
-    min-width: 160px;
 }
 
 .details .detailBtn p {
@@ -235,6 +221,11 @@ footer p {
     .planetImage {
         width: 100%;
     }
+    .planetImage img {
+        height: auto;
+        max-height: 400px;
+        width: auto;
+    }
     .planetContent {
         width: 100%;
     }
@@ -293,6 +284,7 @@ footer p {
     }
     .planetImage img {
         max-width: 300px;
+        height: auto;
     }
     .planetContent {
         width: 100%;
